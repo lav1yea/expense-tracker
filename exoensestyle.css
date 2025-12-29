@@ -1,0 +1,107 @@
+
+
+* {
+   
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background: linear-gradient(135deg, #f5f7fa, #144ba1);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container */
+#CONTAINER {
+    background: #e0f7fa;
+    width: 450px;
+    min-height: 500px;
+    border-radius: 20px;
+    border: none;
+    padding: 30px 20px;
+    box-shadow: 10px 10px 30px rgba(0,0,0,0.15), -10px -10px 30px rgba(255,255,255,0.7);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#CONTAINER:hover {
+    transform: scale(1.03);
+    box-shadow: 10px 10px 40px rgba(0,0,0,0.2), -10px -10px 40px rgba(255,255,255,0.8);
+}
+
+/* Title */
+h2 {
+    font-size: 30px;
+    color: #875faf;
+    margin-bottom: 20px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* Inputs */
+#expenseInput, #amountInput {
+    width: 300px;
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: none;
+    margin-bottom: 15px;
+    box-shadow: inset 5px 5px 15px rgba(0,0,0,0.05), inset -5px -5px 15px rgba(255,255,255,0.7);
+    transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+#expenseInput:focus, #amountInput:focus {
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1), -2px -2px 5px rgba(255,255,255,0.9);
+    transform: scale(1.02);
+}
+
+/* Buttons */
+#buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+#buttons button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    box-shadow: 4px 4px 15px rgba(0,0,0,0.1), -4px -4px 15px rgba(255,255,255,0.6);
+    transition: all 0.3s ease;
+}
+
+#buttons button:hover {
+    transform: translateY(-3px) scale(1.05);
+    background: linear-gradient(135deg, rgb(208, 83, 158), rgb(227, 66, 147));
+    box-shadow: 6px 6px 20px rgba(0,0,0,0.2), -6px -6px 20px rgba(255,255,255,0.8);
+}
+
+/* Expense List */
+ul {
+    color: #2d0a0a91;
+    font-weight: 500;
+    font-style: italic;
+    list-style: none;
+    max-height: 100px;
+    padding: 0;
+}
+
+
+
+/* Total Amount */
+#totalAmount {
+    color: #1d89cd;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+

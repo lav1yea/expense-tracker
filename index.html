@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="exoensestyle.css">
+    <title>EXPENSE TRACKER</title>
+   
+</head>
+<body>
+    <div id="CONTAINER">
+    <form>
+        
+<div id="expenseTracker">
+        <h2>Expense Tracker</h2>
+        <input id="expenseInput" placeholder="Add expense name" type="text" required>
+        <input id="amountInput" placeholder="Add amount" type="number" required>
+        </div>
+<div id="buttons">
+        <button type="button" id="submit">Add Expense</button>
+        <button type="button" id="delete">Delete Expense</button>
+        <button type="button" id="clear">Clear Expense</button>
+        </div>
+
+        <ul id="expenseList"></ul>
+        <span id="totalAmount">Total Expense: $0</span>
+       
+    </form>
+     </div>
+     <script src="expensejavascript.js"></script>
+</body>
+</html>
